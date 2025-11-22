@@ -1,0 +1,286 @@
+/* ========================================================= */
+/* 7. LOGIN FORM STYLES */
+/* ========================================================= */
+.login-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 16px;
+  flex-grow: 1; /* Allows the section to fill the space above the footer */
+  /* Use a slightly darker background than the light collection section, 
+       but not as dark as the main body background, for contrast. */
+  background-color: var(--light-bg);
+}
+
+.login-container {
+  background-color: black; /* White background for the form box */
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.login-container h2 {
+  color: var(--dark-brown); /* Dark brown title */
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: var(--dark-brown);
+  font-size: 14px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--muted); /* Light grey border */
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 16px;
+  color: var(--text-dark);
+}
+
+.input-group input:focus {
+  border-color: var(--accent); /* Accent color border on focus */
+  outline: none;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--accent); /* Gold brand color */
+  color: var(--text-dark);
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background-color: #c79e28; /* Slightly darker gold on hover */
+}
+
+.forgot-password {
+  display: block;
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--medium-brown); /* Label brown for link */
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.forgot-password:hover {
+  color: var(--dark-brown);
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+:root {
+  --bg: #ffffff;
+  --text: #ffffff;
+  --text-dark: #222;
+  --muted: #ddd;
+  --accent: #f0c330;
+  --border: #4a4a4a;
+  --brand: #f0c330;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background-image: url("Pictures/pexels-pixabay-326333.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center center;
+  background-color: #3d2a1b;
+  color: var(--text);
+}
+
+.promo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: var(--accent);
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.promo-btn {
+  padding: 6px 10px;
+  background: var(--accent);
+  color: var(--text-dark);
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.8);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--brand);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+  text-decoration: none;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu > li {
+  position: relative;
+}
+
+.menu > li > a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: bold;
+  padding: 8px 12px;
+  display: block;
+}
+
+.menu > li:hover > a {
+  color: var(--accent);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #252525;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  display: none;
+  min-width: 220px;
+  z-index: 1000;
+}
+
+.dropdown-menu li {
+  border-bottom: 1px solid #353535;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 16px;
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #3d3d3d;
+  color: var(--accent);
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 2px 6px;
+  background: #252525;
+}
+
+.search input {
+  border: none;
+  outline: none;
+  padding: 6px;
+  width: 180px;
+  font-size: 14px;
+  background: transparent;
+  color: var(--text);
+}
+
+.search button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.icon-btn {
+  text-decoration: none;
+  font-size: 18px;
+  color: var(--text);
+}
+
+.login-btn {
+  padding: 6px 10px;
+  background-color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  color: var(--text-dark);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.login-btn:hover {
+  background: #c79e28;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+@media (max-width: 980px) {
+  .primary-nav {
+    display: none;
+  }
+  .menu-toggle {
+    display: inline-block;
+  }
+}
